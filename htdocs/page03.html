@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Объединение ячеек | Урок 03</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar" aria-label="Страницы урока">
+        <a href="../index.html">Главная</a>
+        <a href="page01.html">Страница 1</a>
+        <a href="page02.html">Страница 2</a>
+        <a href="page03.html" class="active" aria-current="page">Страница 3</a>
+    </nav>
+    <main class="container">
+        <h2 class="text-center">
+            Образец таблицы для верстки
+        </h2>
+        <figure>
+            <img src="../images/table1.png" alt="Таблица для верстки">
+        </figure>
+
+        <h2 class="text-center">
+            Сверстанная таблица
+        </h2>
+        <table border="3" cellspacing="0" cellpadding="0" width="864" height="180" aria-label="Таблица с объединёнными ячейками">
+            <colgroup>
+                <col span="7" width="123">
+            </colgroup>
+            <tr>
+                <td colspan="2" rowspan="2"> </td>
+                <td rowspan="4"> </td>
+                <td colspan="4"> </td>
+            </tr>
+            <tr>
+                <td> </td>
+                <td colspan="3"> </td>
+            </tr>
+            <tr>
+                <td> </td>
+                <td rowspan="2"> </td>
+                <td colspan="2"> </td>
+                <td> </td>
+                <td> </td>
+            </tr>
+            <tr>
+                <td rowspan="2"> </td>
+                <td colspan="2"> </td>
+                <td rowspan="3"> </td>
+                <td> </td>
+            </tr>
+            <tr>
+                <td colspan="2"> </td>
+                <td rowspan="2"> </td>
+                <td> </td>
+                <td rowspan="2"> </td>
+            </tr>
+            <tr>
+                <td> </td>
+                <td> </td>
+                <td> </td>
+                <td> </td>
+            </tr>
+        </table>
+    </main>
+    <footer class="py-3 bg-black">
+        <h4 class="text-center text-gray">Жариков Ярослав, ПВ521, Донецк, 2026</h4>
+    </footer>
+</body>
+</html>

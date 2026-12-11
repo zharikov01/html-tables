@@ -1,0 +1,133 @@
+/* задаем собственные значения отступов */
+html, body {
+    margin: 0;
+    font-family: Calibri, sans-serif;
+}
+
+main {
+    min-height: 78vh;
+}
+
+/* стиль для панели навигации */
+.navbar {
+    text-align: left;
+    font-size: 14pt;
+    
+    padding-top: 5px;
+    padding-bottom: 5px;
+    
+    padding-left: 45px;
+    background-color: transparent;
+
+    border-bottom: solid 1px black;
+}
+
+/* стиль для навигационных ссылок */
+a {
+    font-size: 14pt;
+    
+    /*       v   h     */
+    padding: 5px 15px;
+    font-weight: bolder;
+
+    /* убрать подчеркивание из ссылки */
+    text-decoration: none;
+}
+
+/* стиль для ссылки в подвале страницы */
+.a-link {
+    padding: 0;
+    font-weight: bold;
+
+    /* восстановить подчеркивание на ссылке, т.к. оно убрано из стилей селектора */
+    text-decoration: underline;
+}
+
+/* размеры стрелок для указателей на странице: размеры взяты из ДЗ нв 15.04.2026 */
+.a-img {
+    height: 14px;
+    width: 28px;
+}
+
+/* стиль для текущей (активной) страницы */
+.active {
+    /*border-bottom: 5px solid darkblue;*/
+    background-color: blueviolet;
+    color: floralwhite;
+}
+
+/* заголовок раздела */
+h2 {
+    font-size: 16pt;
+    text-align: left;
+    margin: 12pt 0 0 0;
+    color: rgb(118, 171, 238)  /* значения взяты в Word'е */
+}
+
+/* стиль для абзацев с текстом */
+p {
+    margin: 0 0 8pt 0;
+
+    text-align: justify;
+    font-size: 14pt;
+}
+
+/* подвал страницы */
+
+
+
+/* ******************************** */
+.b {
+    font-weight: bold;
+}
+
+/* Выравнивание текста по центру */
+.text-center {
+    text-align: center;
+}
+
+.my-10pt {
+    margin-top: 10pt;
+    margin-bottom: 10pt;
+}
+
+/* 1 --  5px */
+/* 2 -- 10px */
+/* 3 -- 15px */
+.py-3 {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.bg-black {
+    background-color: black;
+}
+
+.text-gray {
+    color: gray;
+}
+
+.container {
+    margin-left: 35px;
+    margin-right: 35px;
+}
+
+/* Стили абзацев страницы page1.html */
+
+/* Большой шрифт абзаца */
+.font-big {
+    font-size: 18pt;
+    line-height: 19pt;
+}
+
+/* Маленький шрифт абзаца */
+.font-small {
+    font-size: 11pt;
+    line-height: 12pt;
+}
+
+.page-1-p {
+    font-family: Tahoma, Verdana, sans-serif;
+    margin: 0 0 10pt 0;
+    text-align: justify;
+}
